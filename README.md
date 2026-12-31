@@ -1,3 +1,4 @@
+<img width="1568" height="142" alt="how-it-works" src="https://github.com/user-attachments/assets/6306648b-bb81-492d-8f02-3be72786b52c" />
 # Smart Drone Parking Lot Classifier
 
 A machine learning project that classifies parking spaces as **occupied or empty** using overhead drone/camera imagery. Built on the [PKLot dataset](https://web.inf.ufpr.br/vri/databases/parking-lot-database/).
