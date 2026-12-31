@@ -6,13 +6,7 @@
 
 ## How it works
 
-```mermaid
-flowchart LR
-    I[Photo of one<br/>parking space] --> F[Measure edges,<br/>texture and colour]
-    F --> M[Compare 5 models]
-    M --> T[Tune the best]
-    T --> O([Free or taken])
-```
+<p align="center"><img src="docs/diagrams/how-it-works.png" alt="How it works: Photo of one parking space, Measure edges, texture and colour, Compare 5 models, Tune the best, Free or taken" width="784"></p>
 
 A parked car has sharper edges and more texture than empty asphalt. The project measures that directly, so it needs no GPU.
 
